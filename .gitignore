@@ -1,0 +1,18 @@
+# Dokumentasi (screenshot) - tidak ikut di-push
+Dokumentasi/
+
+# Database lokal (berisi data kartu & transaksi) - dibuat otomatis oleh server.py
+*.db
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
